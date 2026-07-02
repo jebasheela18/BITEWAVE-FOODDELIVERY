@@ -18,6 +18,7 @@ import {
 export const navLinks = [
   { label: "Home", to: "/", end: true },
   { label: "Restaurants", to: "/restaurants" },
+  { label: "Foods", to: "/foods" },
   { label: "Categories", to: "/categories" },
   { label: "Offers", to: "/offers" },
 ];
@@ -45,27 +46,33 @@ export const categories = [
   { name: "Comfort", count: "203 places", icon: Soup, color: "bg-orange-500/10 text-orange-500" },
 ];
 
+/**
+ * fullCategories — must match the actual `item.category` values used in menu data.
+ * These values appear in mockData.js menuItems and any Supabase menu_items rows.
+ */
 export const fullCategories = [
+  // Actual categories from mockData.js
   "Pizza",
-  "Burger",
-  "Sandwich",
-  "Shawarma",
-  "Biryani",
-  "BBQ",
-  "Seafood",
-  "South Indian",
-  "North Indian",
-  "Chinese",
-  "Italian",
-  "Mexican",
-  "Arabian",
+  "Starters",
+  "Pasta",
   "Desserts",
-  "Ice Cream",
-  "Cakes",
-  "Juices",
-  "Tea",
-  "Coffee",
+  "Bowls",
+  "Salads",
   "Drinks",
+  "Sushi",
+  "Ramen",
+  "Curries",
+  "Rice",
+  "Sides",
+  "Tacos",
+  "Burgers",
+  // Extra popular categories (will show empty until menu_items are added)
+  "Sandwiches",
+  "Biryani",
+  "Noodles",
+  "Seafood",
+  "Soups",
+  "Wraps",
 ];
 
 export const chennaiCollections = [
@@ -159,7 +166,7 @@ export const footerLinks = [
     title: "Explore",
     items: [
       { label: "Restaurants", to: "/restaurants" },
-      { label: "Chennai", to: "/chennai-restaurants" },
+      { label: "Foods", to: "/foods" },
       { label: "Offers", to: "/offers" },
       { label: "Categories", to: "/categories" },
     ],
